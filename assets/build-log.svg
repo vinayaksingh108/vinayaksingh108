@@ -16,8 +16,8 @@
 <text x="88" y="30" font-size="13" fill="#a9bfcb" letter-spacing="1.8">VIN / BUILD LOG</text>
 <text x="965" y="30" text-anchor="end" font-size="12" fill="#a9bfcb" letter-spacing="1.4">PROFILE / 01</text>
 <text x="39" y="92" fill="#99f5c5" font-size="13" letter-spacing="2.4">COMPUTER SCIENCE  /  IIIT UNA</text>
-<text x="39" y="246" fill="#9cb5c4" font-size="15">C++  ·  Web systems  ·  Open source  ·  Design</text>
-<text x="39" y="309" font-size="12" letter-spacing="1.6" fill="#99f5c5">BUILD  /  LEARN  /  CONTRIBUTE</text>
+<text x="39" y="246" fill="#9cb5c4" font-size="15">C++  ·  Web systems  ·  Problem solving  ·  Design</text>
+<text x="39" y="309" font-size="12" letter-spacing="1.6" fill="#99f5c5">BUILD  /  LEARN  /  CREATE</text>
 <text x="965" y="309" text-anchor="end" font-size="12" letter-spacing="1.4" fill="#a9bfcb">v.01  —  IN PROGRESS</text>
 </g>
 <g font-family="Arial, Helvetica, sans-serif">
