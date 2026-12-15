@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Vinayak Singh — Build Log</title>
+<desc id="desc">A midnight engineering notebook with a mint circuit motif, warm orange accents, and the words Build, Learn, Contribute.</desc>
+<defs>
+  <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#1c3040" stroke-width="1"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e2d"/><stop offset="1" stop-color="#081019"/></linearGradient>
+  <clipPath id="clip"><rect x="1" y="1" width="998" height="328" rx="23"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="330" fill="url(#bg)"/>
+<rect width="1000" height="330" fill="url(#grid)" opacity=".6"/>
+<path d="M0 52H1000M0 278H1000" stroke="#344854" stroke-width="1"/>
+<rect x="0" y="0" width="8" height="330" fill="#99f5c5"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<circle cx="37" cy="26" r="4" fill="#99f5c5"/><circle cx="52" cy="26" r="4" fill="#ffbd8a"/><circle cx="67" cy="26" r="4" fill="#526879"/>
+<text x="88" y="30" font-size="13" fill="#a9bfcb" letter-spacing="1.8">VIN / BUILD LOG</text>
+<text x="965" y="30" text-anchor="end" font-size="12" fill="#a9bfcb" letter-spacing="1.4">PROFILE / 01</text>
+<text x="39" y="92" fill="#99f5c5" font-size="13" letter-spacing="2.4">COMPUTER SCIENCE  /  IIIT UNA</text>
+<text x="39" y="246" fill="#9cb5c4" font-size="15">C++  ·  Web systems  ·  Open source  ·  Design</text>
+<text x="39" y="309" font-size="12" letter-spacing="1.6" fill="#99f5c5">BUILD  /  LEARN  /  CONTRIBUTE</text>
+<text x="965" y="309" text-anchor="end" font-size="12" letter-spacing="1.4" fill="#a9bfcb">v.01  —  IN PROGRESS</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="35" y="169" fill="#f4f7f5" font-weight="700" font-size="75" letter-spacing="-3">Vinayak Singh</text>
+<text x="39" y="208" fill="#ffbd8a" font-size="22" letter-spacing=".3">Engineering with intent.</text>
+</g>
+<g transform="translate(818 165)">
+<circle r="100" fill="#0b1620" stroke="#2c4655" stroke-width="1"/>
+<circle r="76" fill="none" stroke="#43616c" stroke-dasharray="2 8"/>
+<circle r="49" fill="none" stroke="#99f5c5" stroke-opacity=".5"/>
+<path d="M-100 0H100M0-100V100" stroke="#2c4655" stroke-dasharray="4 5"/>
+<path d="M-106-33H-76L-50-7H-23M106 34H76L50 8H23M-34-107V-75L-12-53V-29M34 107V75L12 53V29" stroke="#99f5c5" stroke-width="2" fill="none"/>
+<path d="M-76-76L76 76M-76 76L76-76" stroke="#2c4655" stroke-width="1"/>
+<circle cx="-106" cy="-33" r="4" fill="#99f5c5"/><circle cx="106" cy="34" r="4" fill="#99f5c5"/><circle cx="-34" cy="-107" r="4" fill="#ffbd8a"/><circle cx="34" cy="107" r="4" fill="#ffbd8a"/>
+<rect x="-31" y="-31" width="62" height="62" rx="12" fill="#112c32" stroke="#99f5c5" stroke-width="1.6"/>
+<path d="M-12-10L-23 0L-12 10M12-10L23 0L12 10M5-15L-5 15" stroke="#f4f7f5" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="monospace" font-size="9" fill="#a9bfcb"><text x="-74" y="-82">01</text><text x="64" y="-82">02</text><text x="-74" y="90">03</text><text x="64" y="90">04</text></g>
+</g>
+</g>
+<rect x="1" y="1" width="998" height="328" rx="23" fill="none" stroke="#344854"/>
+</svg>
