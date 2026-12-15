@@ -17,19 +17,19 @@
 
 > I like the intersection of clean engineering, thoughtful design and problems worth solving.
 
-I'm Vinayak, a second-year Computer Science undergraduate at **IIIT Una, India**. I enjoy turning ideas into working prototypes, understanding what happens underneath the abstractions, and contributing to projects beyond my own repositories.
+I'm Vinayak, a second-year Computer Science undergraduate at **IIIT Una, India**. I enjoy turning ideas into working prototypes, understanding what happens underneath the abstractions, and experimenting with new technologies.
 
-My current focus is building a strong foundation in algorithms, web engineering and open-source development. I also enjoy graphic design and embedded systems — a reminder that good engineering is about how things work *and* how people experience them.
+My current focus is building a strong foundation in algorithms, web engineering and software development. I also enjoy graphic design and embedded systems — a reminder that good engineering is about how things work *and* how people experience them.
 
 ```text
 vin@workspace:~$ cat current-focus
 
   01  Data structures & problem solving
   02  Full-stack development & backend systems
-  03  Open-source contribution & code review
+  03  Software engineering & code review
   04  Exploring applied AI and embedded systems
 
-  next milestone → prepare for GSoC 2027
+  next milestone → build and ship useful projects
 ```
 
 ## 02 / Selected builds
@@ -70,18 +70,7 @@ vin@workspace:~$ cat current-focus
 </tr>
 </table>
 
-## 03 / Beyond my own repositories
-
-I am learning open-source development by reading unfamiliar codebases, reproducing problems, running tests and submitting focused changes. My aim is to build credibility through useful contributions, not just a high commit count.
-
-| Project | Contribution | Pull request |
-|:---|:---|:---|
-| OpenWISP / WiFi Login Pages | Jest linting dependency upgrade, regression testing and QA | [#1284 ↗](https://github.com/openwisp/openwisp-wifi-login-pages/pull/1284) |
-| AOSSIE / DebateAI | Reduced redundant follow-status requests in the community feed | [#852 ↗](https://github.com/AOSSIE-Org/DebateAI/pull/852) |
-
-<sub>These are submitted contributions. Their links show the live review and merge status.</sub>
-
-## 04 / My toolkit
+## 03 / My toolkit
 
 | Area | Technologies |
 |:---|:---|
@@ -97,18 +86,17 @@ I am learning open-source development by reading unfamiliar codebases, reproduci
 - Start by understanding the problem and existing implementation.
 - Build the smallest useful version before adding complexity.
 - Test the behaviour, not just whether the code compiles.
-- Keep contributions focused and be honest about limitations.
+- Keep changes focused and be honest about limitations.
 - Treat good feedback as another opportunity to learn.
 
 </details>
 
-## 05 / Signals
+## 04 / Signals
 
 <div align="center">
 
 [![Follow on GitHub](https://img.shields.io/github/followers/vinayaksingh108?label=Follow%20on%20GitHub&style=flat-square&color=16745a&labelColor=152333&logo=github&logoColor=white)](https://github.com/vinayaksingh108?tab=followers)
 [![Coding practice](https://img.shields.io/badge/LeetCode-Practice-ffbd8a?style=flat-square&labelColor=152333&logo=leetcode&logoColor=white)](https://leetcode.com/vinayak_62)
-[![Open source](https://img.shields.io/badge/Open%20source-Learning-99f5c5?style=flat-square&labelColor=152333&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Avinayaksingh108)
 
 [Explore repositories](https://github.com/vinayaksingh108?tab=repositories) &nbsp; / &nbsp; [Contribution activity](https://github.com/vinayaksingh108#year-list-container)
 
